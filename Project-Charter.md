@@ -38,8 +38,8 @@ Assumptions: We are assuming that we are going to be able to learn everything th
 Success Criteria: We will be successful if we meet all of our goals. <br> 
 Scope: We are going to maintain it only related to personal budgeting features.<br>
 Risks and obstacles to success: Time and obstacles are going to be our other responsibilities that we have outside of this projects. <br>
-Signatures:
-Project Manager: Syed
-Project Sponsor: Commerce Bank
-Customer: All people that make and spend money 
-Technical Lead: Shadow Wizard Money Gang (Luke, Anar, Brandon, Julio)
+Signatures: <br>
+Project Manager: Syed<br>
+Project Sponsor: Commerce Bank<br>
+Customer: All people that make and spend money <br>
+Technical Lead: Shadow Wizard Money Gang (Luke, Anar, Brandon, Julio)<br>
