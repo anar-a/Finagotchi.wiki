@@ -21,10 +21,15 @@ Stakeholders and Expectation: Commerce Bank is the stakeholder, and the expectat
 Purpose: The purpose of our financial application is going to be encourage people to keep track of their finances through the enjoyment of a game. <br>
 Goals and Objectives:
 - Providing a way to track your budget
-- Making a character that people identify with
+- Making a character that people identify with <br>
 Schedule Information (Major milestones and deliverables):
+Our major milestones are going to be:
+- Creating a log in page
+- creating the home page
+- adding a page that allows budget tracking <br>
 Financial Information (Cost estimate and budget information):
-Project Priorities and degrees of freedom: Our priorities are going to be a 
+We are going to assume that the cost is going to be 0 for the time being as we are going to deploy this to Vercel using the free tier and we plan on using the free tier of supabase. <br>
+Project Priorities and degrees of freedom: Our priorities are going to be to hit all of the expectations that is being presented by our stakeholders (Commerce Bank) and to also add our own features so that our project becomes unique. The degrees of freedom will take place in the form of creativity, any ideas will be welcome.
 Approach: Weekly reflection and goal oriented motivation. <br>
 Constraints: Time and outside responsibilities <br>
 Assumptions: We are assuming that we are going to be able to learn everything that we need within the given amount of time. <br>
