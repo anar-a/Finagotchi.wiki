@@ -21,7 +21,7 @@ Stakeholders and Expectation: Commerce Bank is the stakeholder, and the expectat
 Purpose: The purpose of our financial application is going to be encourage people to keep track of their finances through the enjoyment of a game. <br>
 Goals and Objectives:
 - Providing a way to track your budget
-- Making a character that people identify with <br>
+- Making a character that people identify with <br><br>
 Schedule Information (Major milestones and deliverables):
 Our major milestones are going to be:
 - Creating a log in page
