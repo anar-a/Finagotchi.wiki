@@ -68,3 +68,4 @@ The team has agreed to conform to the Agile methodological mindset.
 
 # 3 Work Plan
 ## 3.1 Activities and Tasks
+## 3.2 Release Plan
