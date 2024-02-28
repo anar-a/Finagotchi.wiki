@@ -1,3 +1,5 @@
+### Group Members: Luke Ragan, Julio Gracida, Anar Agayev, Brandon Zubia
+
 # Project Plan
 ## 1.1 Purpose and Scope
 The purpose of our project is to learn the software development process while working as a team. We are expecting to learn about the process as a whole, earning practical experience while creating some sort of presentable application that mimics real world functionalities. We are not expecting our application to be taken up by the bank and used by their customers. The main purpose is to learn.
@@ -30,4 +32,12 @@ The purpose of our project is to learn the software development process while wo
 * Our project must be finished by May 3, 2024
 * We are provided with no budget to complete this project
 
+## 1.5 Schedule and Budget Summary
+There is no provided budget for our project as of right now
+### Major milestones and dates
+* Mid-semester check-in - demonstrate what is finished so far and ask clarifying questions, get feedback
+* May 3, 2024 - Project completion
+
+## 1.6 Success Criteria
+Our success criteria is mostly based on delivering the minimum viable product. Our minimum viable product is one which implements the main functionalities we have imagined for our project. These include the budgeting page for a user to interact with,
 
