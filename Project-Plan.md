@@ -40,5 +40,4 @@ There is no provided budget for our project as of right now
 * May 3, 2024 - Project completion
 
 ## 1.6 Success Criteria
-Our success criteria is mostly based on delivering the minimum viable product. Our minimum viable product is one which implements the main functionalities we have imagined for our project. These include the budgeting page for a user to interact with,
-
+Our success criteria is mostly based on delivering the minimum viable product. Our minimum viable product is one which implements the main functionalities we have imagined for our project. These include the budgeting page for a user to interact with, an interface to engage with the pet, and a method for users to sign up and log in to the website.
