@@ -1,4 +1,5 @@
-### Group Members: Luke Ragan, Julio Gracida, Anar Agayev, Brandon Zubia
+### Group Members
+Luke Ragan, Julio Gracida, Anar Agayev, Brandon Zubia
 
 # Project Plan
 ## 1.1 Purpose and Scope
