@@ -41,3 +41,30 @@ There is no provided budget for our project as of right now
 
 ## 1.6 Success Criteria
 Our success criteria is mostly based on delivering the minimum viable product. Our minimum viable product is one which implements the main functionalities we have imagined for our project. These include the budgeting page for a user to interact with, an interface to engage with the pet, and a method for users to sign up and log in to the website.
+
+## 1.7 Definitions
+
+## 1.8 Evolution of the Project Plan
+As we come across major changes to our plans, they will be reflected in this project plan.
+
+# 2 Startup plan
+## 2.1 Team Organization
+* Project Sponsor / Stakeholder - Commerce Bank
+* Project Manager - Syed Jawah Shah
+* Developers (4) - Luke Ragan, Julio Gracida, Anar Agayev, Brandon Zubia
+* Customer - The General Public
+
+## 2.2 Project Communications
+Our communication is generally made in person when we attend class, or online through Discord for convenience.
+
+## 2.3 Technical Process
+The team has agreed to conform to the Agile methodological mindset. 
+
+## 2.4 Tools
+* We are using Kanban boards (Trello) to organize our work
+* GitHub is used as our main repository (version control)
+* Our wiki will also be available on GitHub
+* Figma to make web UI mockups
+
+# 3 Work Plan
+## 3.1 Activities and Tasks
