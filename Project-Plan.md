@@ -14,6 +14,20 @@ The purpose of our project is to learn the software development process while wo
 * Allow users to sign in and have account data
 
 ## 1.3 Project Deliverables
+### Delivered by the end of the semester
+* GitHub repository link to the entire project's source code
+* A presentation to the bank team demonstrating our work
+* All written accounts of our process, stored in this Wiki
+* The Figma mockups we used to inspire our design
 
+## 1.4 Assumptions and Constraints
+### Assumptions
+* The team will work together to see this project to its completion
+* This project won't see use in a production application
+* We are relatively free to make any application as long as it is related to finances
+* The source code for this project will be available to our "customer" (Commerce Bank)
+### Constraints
+* Our project must be finished by May 3, 2024
+* We are provided with no budget to complete this project
 
 
