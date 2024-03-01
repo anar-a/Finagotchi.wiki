@@ -69,3 +69,16 @@ The team has agreed to conform to the Agile methodological mindset.
 # 3 Work Plan
 ## 3.1 Activities and Tasks
 ## 3.2 Release Plan
+## 3.3 Iteration Plans
+We currently assign tasks to each member for completion per iteration.
+## 3.4 
+There is no given budget for this project.
+
+# 4 Control Plan
+## 4.1 Monitoring and Control
+### Weekly
+Our team meets up three days a week as basic class attendance. We communicate on discord to discuss new features, ideas, progress, and project information.
+## 4.2 Project Measurements 
+Basic estimation - By the end of march, most features should be integrated. In April we will spend most of our effort on UI work.
+
+# 5 Supporting Process Plans
