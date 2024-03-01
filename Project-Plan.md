@@ -82,3 +82,11 @@ Our team meets up three days a week as basic class attendance. We communicate on
 Basic estimation - By the end of march, most features should be integrated. In April we will spend most of our effort on UI work.
 
 # 5 Supporting Process Plans
+## 5.1 Risk Management Plan
+Since we have no current users or budget invested into the app, there is minimal risk involved. Changes have little impact on others in regards to danger. Most risk relates to the time we have to spend fixing problems that may occur.
+## 5.2 Configuration Management Plan
+All source code for the project is stored on a central GitHub repository. Information and resources regarding our code and architecture is also in the GitHub wiki for our repository. Page routes for the application are based on a file directory structure. Any folder with a page.ts file considered a route. Anyone who wants to make a change to the repository must make a branch, commit their changes, push them, and make a pull request on GitHub. The pull request must then be approved by at least one other person before it can be merged.
+## 5.3 Verification and Validation Plan
+To ensure the quality of our product, we engage in discussions for new features, and require approval for changes to go through.
+## 5.4 Product Acceptance Plan
+As we are developing the base prototype for our application, the standards are relatively low in terms of what is required. For feature implementations, they should function as required. The UI, which will be focused on later in the project, should be user-friendly and utilize negative space.
