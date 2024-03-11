@@ -1,5 +1,5 @@
 ### Table of Contents
-[Overview](https://www.prisma.io/docs/orm/prisma-client/queries/crud)
+[Overview](https://github.com/anar-a/Finagotchi/wiki/Database-Management-(Supabase-and-Prisma)#overview)
 Supabase Database Structure  
 Migrating Supabase Changes to Prisma  
 Writing CRUD features  
