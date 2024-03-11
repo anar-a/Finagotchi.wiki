@@ -1,5 +1,5 @@
 ### Table of Contents
-Overview Prisma and Supabase  
+[Overview](https://www.prisma.io/docs/orm/prisma-client/queries/crud)
 Supabase Database Structure  
 Migrating Supabase Changes to Prisma  
 Writing CRUD features  
