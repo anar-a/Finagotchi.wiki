@@ -25,8 +25,9 @@ The transaction table is comprised of the transactions that the user has done.
 * amount (ex: 10.50, the amount that was spent in that transaction)
 * budget (ex: 1, foreign key that associates this transaction with the budget that it affects)
 
-### Migrating Supabase Changes to Prisma 
+### Migrating Supabase Changes to Prisma  
 In order to bring database changes that were made in prisma over to the project you will run the following command in the terminal:  
+
 npx prisma db pull  
 
 ### Writing CRUD features  
