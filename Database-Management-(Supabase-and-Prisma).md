@@ -1,6 +1,6 @@
 ### Table of Contents
 [Overview](https://github.com/anar-a/Finagotchi/wiki/Database-Management-(Supabase-and-Prisma)#overview)  
-Supabase Database Structure  
+[Supabase Database Structure](https://github.com/anar-a/Finagotchi/wiki/Database-Management-(Supabase-and-Prisma)#supabase-database-structure)  
 Migrating Supabase Changes to Prisma  
 Writing CRUD features  
 
