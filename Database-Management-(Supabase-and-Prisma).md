@@ -2,7 +2,7 @@
 [Overview](https://github.com/anar-a/Finagotchi/wiki/Database-Management-(Supabase-and-Prisma)#overview)  
 [Supabase Database Structure](https://github.com/anar-a/Finagotchi/wiki/Database-Management-(Supabase-and-Prisma)#supabase-database-structure)  
 [Migrating Supabase Changes to Prisma](https://github.com/anar-a/Finagotchi/wiki/Database-Management-(Supabase-and-Prisma)#migrating-supabase-changes-to-prisma)  
-Writing CRUD features  
+[Writing CRUD Features](https://github.com/anar-a/Finagotchi/wiki/Database-Management-(Supabase-and-Prisma)#writing-crud-features)  
 
 ### Overview
 We're using Supabase to store our data. Supabase is a service that hosts full Postgres Databases. A deeper look into our database set up is in the Supabase Database Structure. To interact with that data we are going to be using Prisma in our NextJS application. Prisma, allows us to connect to our database in Prisma and allows us to write CRUD operations through out our web application.
