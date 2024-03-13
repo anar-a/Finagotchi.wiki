@@ -32,6 +32,18 @@ const budgets: BudgetData[] = [
 
 const newBudgets = await createBudgets(budgets);
 ```
+# Getting budgets
+## Getting a specific budget
+```ts
+const budgetId = 58;
+const budget = await getBudget(budgetId);
+console.log(budget);
+```
+## Getting all budgets that a user has
+```ts
+const budgets = await getBudgets();
+console.log(budgets);
+```
 
 # Editing a budget
 Editing a budget can be done by passing the ID of the budget to edit, along with the entire updated budget object. 
