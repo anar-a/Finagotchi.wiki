@@ -2,6 +2,10 @@
 For querying from the server, use /db/budget.ts. These are not validated and will return information freely, which can be dangerous. These can't be called directly from the client as they will error
 
 # Front-end Examples
+## IMPORTANT! To create a budget, there must exist a USER in the database for the signed in email. This can be done by calling requestCreateUser() from the front end.
+
+This should be added to the signup experience so that it creates a user when the user signs up for the first time, but I'm not sure how to do that yet.
+
 # Creating a budget
 
 ```ts      
