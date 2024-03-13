@@ -39,11 +39,21 @@ Editing a budget can be done by passing the ID of the budget to edit, along with
 <sub> Note: although the entire object is passed, it will only update certain fields, such as the target, spent, and description. User and created timestamp are not updated. </sub>
 
 ```ts
+const budgetId = 54;
 
-const budget = await getBudget(53);
+const budget = await getBudget(budgetId);
 if (budget) {
   budget.target = 500;
-  const editedBudget = await editBudget(53, budget)
+  const editedBudget = await editBudget(Number(budget.id), budget) // budget.id to get the ID of the budget if it wasnt defined earlier
   console.log(editedBudget) // returns the edited budget if it was successful or undefined
 }
+```
+
+# Deleting a budget
+Pass the ID of the budget to delete. The server will only delete the budget if the user actually has a budget with this ID.
+
+```ts
+const budgetId = 54;
+const deletedBudget = await deleteBudget(budgetId);
+console.log(deletedBudget) // returns the deleted budget info if successfully deleted
 ```
