@@ -1,3 +1,5 @@
+## Luke Ragan, Julio Gracida, Anar Agayev, Brandon Zubia
+
 # 1 Introduction
 ## 1.1 Overview
 ## 1.2 Goals and Objectives
