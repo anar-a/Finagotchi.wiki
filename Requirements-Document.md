@@ -14,9 +14,12 @@ This document outlines the requirements of the Finagotchi Budgeting App our grou
 Finagotchi will be making a budgeting application with imaginary users in mind. While our "customer" is Commerce Bank, as we are making the application for them, we are not expecting it to see public use. However, the imaginary user provides a baseline expectation for who might use our app. It will be a relatively simple budgeting solution that covers the minimum viable product and perhaps reaches some stretch goals.
 
 ## 1.6 Assumptions
+* The product won't be used commercially
+* The final product and feature requirements are relatively relaxed, as long as we fulfill the general requirements provided by Commerce Bank.
+* We won't be provided any budget for the project
+* Our project will be presented to the customer at the end of the semester. At this point, the minimum viable product is expected to be delivered.
 
 # 2 General Design Constraints
-
 ## 2.1 Product Environment
 
 ## 2.2 User Characteristics
