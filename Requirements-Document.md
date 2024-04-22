@@ -21,12 +21,21 @@ Finagotchi will be making a budgeting application with imaginary users in mind. 
 
 # 2 General Design Constraints
 ## 2.1 Product Environment
+Our website is a completely standalone solution that does not require or depend on any provided environments. It is meant to be its own solution. Perhaps if it was meant to be put into a commercial environment would it need to interact with other systems, such as an active directory for employees or users.
 
 ## 2.2 User Characteristics
+The specific end user in mind is not exactly known, as something like budgeting can be used by people of all ages. While we believe those familiar with Tamagotchis would find our application familiar, it could be entertaining to anybody. The goal is to enlighten users with a new budgeting experience. Those who may have trouble committing to normal budgeting apps might find the rewarding game more persuasive.
 
 ## 2.3 Mandated Constraints
+The application must have:
+* Login and Register page
+* Home page / dashboard
+* At least 2 additional pages
+* User profile and settings
+* 2 stretch goals met
 
 ## 2.4 Potential System Evolution
+
 
 # 3 Nonfunctional Requirements
 
