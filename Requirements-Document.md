@@ -42,22 +42,20 @@ Our phonebook may potentially evolve such that we may release it to the public. 
 For our product to be usable, a new user must be able to operate its main/core functions without additional instructions or guides. In that sense, our application should be relatively self-explanatory. We are hoping to achieve this through UI decisions as well as application structure and flow.
 
 ## 3.2 Operational Requirements
-To operate, our application requires a server to host it. As of right now, this is simply our local machine, meaning that it is not accessible to an outside source. Our goal is to host it on the cloud
+To operate, our application requires a server to host it. As of right now, this is simply our local machine, meaning that it is not accessible to an outside source. Our goal is to host it on the cloud. Users will be able to then access it with their phones, laptops, and other computers with an internet connection. The user should be in an environment where they can use the website, such as a room or such.
 
 ## 3.3 Performance Requirements
+Website usability is tied in with the speed that pages load. As our application is a website, it is important that it responds quickly, otherwise users may become frustrated, find our website unusable, and abandon it. As every user has different levels of patience, it is not simple to establish a baseline for how fast the pages should load. In general, even two seconds becomes a noticeably slow loading time in modern times. As such we would want most of our actions to take 2 seconds maximum to load. Any longer than that is generally unacceptable, and we would hope that most actions would complete within 1 second or less.
 
 ## 3.4 Security Requirements
+There is no admin dashboard for our application. Since each budget and their transactions are associated with a given user, these pages require users to be signed in. No user should be able to manipulate another user's budget, and so permissions and authorization are required for such a thing.
 
 ## 3.5 Safety Requirements
+This probably doesn't apply as much to our application because it's simply a website. However, there are a few things users should be careful of. Addiction and games come hand in hand, and we wouldn't want our users to be cripplingly addicted.. TO GETTING #RICH. Which is entirely possible with our budgeting game. This would be a good thing, probably, be we also don't want users to dedicate their lives to their pets. Please exercise caution.
 
 ## 3.6 Legal Requirements 
-
-## 3.7 Other Quality Attributes
-
-## 3.8 Documentation and Training
+DISCLAIMER: We are not financial advisors.
 
 ## 3.9 External Interface
+The website is accessed from one place. Perhaps each user's device would be considered an external interface.
 
-## 3.9.1 User Interface
-
-# 4 System Features
