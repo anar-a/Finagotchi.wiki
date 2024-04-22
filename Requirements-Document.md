@@ -35,13 +35,14 @@ The application must have:
 * 2 stretch goals met
 
 ## 2.4 Potential System Evolution
-
+Our phonebook may potentially evolve such that we may release it to the public. This is still something we are considering and don't know for sure, but it could be a fun opportunity to witness our own product as it is received. It would also give us experience in perhaps getting feedback from the public rather than a familiar individual.
 
 # 3 Nonfunctional Requirements
-
 ## 3.1 Usability Requirements
+For our product to be usable, a new user must be able to operate its main/core functions without additional instructions or guides. In that sense, our application should be relatively self-explanatory. We are hoping to achieve this through UI decisions as well as application structure and flow.
 
 ## 3.2 Operational Requirements
+To operate, our application requires a server to host it. As of right now, this is simply our local machine, meaning that it is not accessible to an outside source. Our goal is to host it on the cloud
 
 ## 3.3 Performance Requirements
 
