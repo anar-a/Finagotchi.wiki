@@ -81,4 +81,9 @@ The user should be able to register an account with their email. Their budgets a
 * Risk: low
 * Value: high
 
+### Edit Profile and Account
+The user should be able to edit their account details for personalization purposes.
 
+* Cost: low
+* Risk: low
+* Value: average
