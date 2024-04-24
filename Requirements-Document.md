@@ -59,7 +59,6 @@ DISCLAIMER: We are not financial advisors.
 ## 3.9 External Interface
 The website is accessed from one place. Perhaps each user's device would be considered an external interface.
 
-#4
-## Feature Requirements
+# 4 System Features
 ### Feature: Manipulate Budget
 Description: The user should be able to add, edit, and delete budgets. 
