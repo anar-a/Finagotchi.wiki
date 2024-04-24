@@ -73,3 +73,12 @@ This feature relies on the budget feature to be implemented. Once a user can add
 * Cost: medium
 * Risk: low
 * Value: high
+
+### Sign up and Log In
+The user should be able to register an account with their email. Their budgets and transactions will be associated with this account. The cost factor for this may get considerably high, as we used a third party provider to host our authentication. Once our monthly active users exceeds 7500, we will start being charged per monthly active user. However, as we do not expect to release this quite yet, there is no associated cost.
+
+* Cost: low, potentially high
+* Risk: low
+* Value: high
+
+
