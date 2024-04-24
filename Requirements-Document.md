@@ -63,6 +63,13 @@ The website is accessed from one place. Perhaps each user's device would be cons
 ### Manipulate Budget
 Description: The user should be able to add, edit, and delete budgets. The budget should have a name, goal, and the target amount spent. This will be one of the application's main functions.
 
+Cost: medium
+Risk: low
+Value: high
 
 ### Manipulate transactions
-Each 
+This feature relies on the budget feature to be implemented. Once a user can add a budget, they should also be able to add transactions which further reflect on budgets. A transaction should belong to a certain budget, and when added, will deplete how much remains for the target in the aforementioned budget.
+
+Cost: medium
+Risk: low
+Value: high
