@@ -60,5 +60,9 @@ DISCLAIMER: We are not financial advisors.
 The website is accessed from one place. Perhaps each user's device would be considered an external interface.
 
 # 4 System Features
-### Feature: Manipulate Budget
-Description: The user should be able to add, edit, and delete budgets. 
+### Manipulate Budget
+Description: The user should be able to add, edit, and delete budgets. The budget should have a name, goal, and the target amount spent. This will be one of the application's main functions.
+
+
+### Manipulate transactions
+Each 
