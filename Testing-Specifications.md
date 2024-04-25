@@ -1,6 +1,6 @@
 # Testing Document and Specifications
 
-### Test Case 1.1.1
+## Test Case 1.1.1
 Title: The user signs up to the website
 
 Feature: Sign up and Log In
@@ -21,7 +21,7 @@ Expected Results:
 * The user should be redirected to a page requesting permissions to access their account
 * Accepting that will redirect the user to the signup-experience page
 
-### Test Case 1.1.2
+## Test Case 1.1.2
 Title: The user provides a weak password
 
 Feature: Sign up and Log in
