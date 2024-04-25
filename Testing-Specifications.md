@@ -2,27 +2,40 @@
 
 ### Test Case 1.1.1
 Title: The user signs up to the website
+
 Feature: Sign up and Log In
+
 Purpose: Ensures that the user can sign up to the site, which facilitates the rest of the user experience, as budgets and transactions are all associated to an account.
+
 Test Data: A proper email and password. Passwords must fulfill the following requirements:
+
 ![image](https://github.com/anar-a/Finagotchi/assets/92618774/60d22ce1-68f3-4a0c-a610-bf086550127e)
+
 Test Actions:
 * Go to the website
 * Click sign up on the navigation bar
+* Enter the information
 * Create the account
+
 Expected Results:
 * The user should be redirected to a page requesting permissions to access their account
 * Accepting that will redirect the user to the signup-experience page
 
 ### Test Case 1.1.2
 Title: The user provides a weak password
+
 Feature: Sign up and Log in
+
 Purpose: The user should not be allowed to sign up with a weak password, as this would compromise our website's security for users.
+
 Test Data: A weak password that does not fulfill the requirements specified in the image for the previous test case (1.1.1). Such a password might be something like "password" or "1234".
+
 Test Actions:
 * Go to the website
 * Click sign up on the navigation bar
-* Click create account
+* Enter the information
+* Click continue
+
 Expected Results:
 * The user should not be redirected
 * They should be informed that the password requirements have not been met
