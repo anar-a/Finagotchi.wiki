@@ -16,7 +16,9 @@ Steps required to reproduce:
 * Get redirect to the dashboard
 * Check the profile modal's name field
 
+Cause: Pull request conflicting with an older pull request
+
 Status: Open
 
-Cause: Pull request conflicting with an older pull request
+Resolution: None
 
