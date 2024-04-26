@@ -1,6 +1,6 @@
 # Testing Document and Specifications
 
-## Test Case 1.1.1
+# Test Case 1.1.1
 Title: The user signs up to the website correctly and gets redirected to the signup experience
 
 Feature: Sign up and Log In
@@ -21,7 +21,7 @@ Expected Results:
 * The user should be redirected to a page requesting permissions to access their account
 * Accepting that will redirect the user to the signup-experience page
 
-## Test Case 1.1.2
+# Test Case 1.1.2
 Title: The user provides a weak password
 
 Feature: Sign up and Log in
@@ -40,7 +40,7 @@ Expected Results:
 * The user should not be redirected
 * They should be informed that the password requirements have not been met
 
-## Test Case 1.1.3
+# Test Case 1.1.3
 Title: User completes the signup experience and adds budgets which should show up on the carousel in the dashboard
 
 Feature: Sign up and Log In
