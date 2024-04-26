@@ -41,8 +41,28 @@ Expected Results:
 * They should be informed that the password requirements have not been met
 
 # Test Case 1.1.3
-Title: User completes the signup experience and adds budgets which should show up on the carousel in the dashboard
+Title: User completes the signup experience and adds budgets which should show up on the carousel in the dashboard. The user's information should also show up.
 
 Feature: Sign up and Log In
 
+Purpose: Ensure that the user is able to initialize their account budgets. Budgets are one of the main pillars of our application and considered part of our MVP.
 
+Test Data: Valid account information, valid signup-experience information
+
+Test Actions:
+* Go to the website
+* Click sign up on the navigation bar
+* Sign up with an account
+* Redirect to the signup-experience page
+* Enter a valid name and budget
+* Click next
+* Enter a valid pet name
+* Submit
+
+Expected Results:
+* The user should be redirected to /dashboard
+* The carousel should appear
+* The carousel should load with the user's data
+* Clicking the profile button will show the user's and pet's data entered in the signup-experience
+
+### This test resulted in incident 1.1.3 in the test report
