@@ -1,7 +1,7 @@
 # Testing Document and Specifications
 
 ## Test Case 1.1.1
-Title: The user signs up to the website
+Title: The user signs up to the website correctly and gets redirected to the signup experience
 
 Feature: Sign up and Log In
 
@@ -39,4 +39,10 @@ Test Actions:
 Expected Results:
 * The user should not be redirected
 * They should be informed that the password requirements have not been met
+
+## Test Case 1.1.3
+Title: User completes the signup experience and adds budgets which should show up on the carousel in the dashboard
+
+Feature: Sign up and Log In
+
 
