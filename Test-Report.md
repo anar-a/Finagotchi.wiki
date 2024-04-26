@@ -2,7 +2,7 @@
 
 # Incidents
 
-### 1.1.3
+### 1.1.3.1
 Description: User completes the signup experience and adds budgets which should show up on the carousel in the dashboard
 
 Severity: Low
@@ -22,3 +22,22 @@ Status: Open
 
 Resolution: None
 
+### 1.1.3.2
+Description: User completes the signup experience and adds a single budget.
+
+Severity: High
+
+Date: 4/26/2024
+
+Steps required to reproduce:
+* Sign up for an account
+* Enter a name into the account name field
+* Add only ONE budget
+* Complete the signup experience
+* Get redirect to the dashboard
+
+Cause: Bug that showed up now even though it's been here the whole time
+
+Status: Open
+
+Resolution: Adding more than one budget doesn't cause this. The actual fix:
