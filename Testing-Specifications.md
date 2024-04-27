@@ -104,3 +104,51 @@ Test Actions:
 Expected Results
 * The negative transaction amount shouldn't even be allowed as an input into the field. If working as intended, the input is to be rejected.
 
+# Test Case 3.1
+
+Feature: Editing the profile name
+
+Purpose: Ensuring the functionality of editing usernames (low priority but still worthwhile)
+
+Test Data: A valid account already created
+
+Test Actions:
+* Go to the dashboard page (/dashboard)
+* Click on the profile button
+* Allow the modal to load
+* Click edit
+* Type in a new valid user name
+* Click save
+* Refresh the page
+* Click edit again
+
+Expected Results:
+* The new name should now be in the field where the name is displayed. If the old one is there then it is not functioning properly.
+
+# Test Case
+
+Feature:
+
+Purpose:
+
+Test Data:
+
+Test Actions:
+*
+
+Expected Results:
+*
+
+# Test Case
+
+Feature:
+
+Purpose:
+
+Test Data:
+
+Test Actions:
+*
+
+Expected Results:
+*
