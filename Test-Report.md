@@ -2,7 +2,7 @@
 
 # Incidents
 
-### 1.3.1
+# Incident 1.3.1
 Description: User completes the signup experience and adds budgets which should show up on the carousel in the dashboard
 
 Severity: Low
@@ -22,7 +22,7 @@ Status: Closed
 
 Resolution: Transferring the code to another file which ended up working better.
 
-### 1.3.2
+# Incident 1.3.2
 Description: User completes the signup experience and adds a single budget.
 
 Severity: High
