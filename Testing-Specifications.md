@@ -125,19 +125,66 @@ Test Actions:
 Expected Results:
 * The new name should now be in the field where the name is displayed. If the old one is there then it is not functioning properly.
 
-# Test Case
+# Test Case 3.1
 
-Feature:
+Feature: Editing the pet's name in the user profile
 
-Purpose:
+Purpose: User's should be allowed to edit their pet names for the sake of customization. It is another low priority feature without much consequence but is still worthwhile for the sake of appeal.
 
-Test Data:
+Test Data: A valid account created
 
 Test Actions:
-*
+* Go to the dashboard page (/dashboard)
+* Click on the profile button
+* Allow the modal to load
+* Click edit
+* Type in a new valid pet name
+* Click save
+* Refresh the page
+* Click edit again
 
 Expected Results:
-*
+* The changed pet's name should be reflected in the profile modal. If it remains unchanged, then the feature isn't functioning as intended.
+
+# Test Case 4.1
+
+Feature: The transaction page
+
+Purpose: The transaction page is a convenient way to view all transactions made against various budgets. This test's purpose is to see that the page works as intended.
+
+Test Data:
+* A valid account create
+* A budget
+* A Transaction made against the budget
+
+Test Actions:
+* Go to the dashboard
+* Click transactions from the left menu
+
+Expected Results:
+* Any transactions against the budget should be listed in this page. If there are any not listed, then it isn't working as intended.
+
+# Test Case 4.2
+
+Feature: Adding a transaction from the transaction page
+
+Purpose: The transaction page is another way to add transactions to budgets.
+
+Test Data:
+* A valid account
+* At least one budget associated with the account
+
+Test Actions:
+* Go to the dashboard
+* From the left menu click transactions
+* Once the page loads, enter a transaction name
+* Enter a valid amount
+* Select a budget
+* Click "add transaction"
+
+Expected Results:
+* The button should become disabled for a moment
+* A transaction with the provided information should appear shortly after. If one appears with the correct information, things are working as intended.
 
 # Test Case
 
