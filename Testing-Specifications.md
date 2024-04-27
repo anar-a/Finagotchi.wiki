@@ -69,27 +69,38 @@ Expected Results:
 
 # Test case 2.1
 
-Feature
+Feature: Adding transactions
 
-Purpose
+Purpose: Test that adding a valid transaction reflects upon its selected budget
 
-Test Data
-
-Test Actions
-
-Expected Results
-
-
-
-# Test Case 2.1.1
-
-Feature
-
-Purpose
-
-Test Data
+Test Data: A valid budget
 
 Test Actions
+* Click the create transaction button, near the carousel, from the dashboard
+* Enter a valid transaction name, like "Test Transaction"
+* Enter a valid transaction amount, such as 100
+* Select a budget from the menu and memorize it for later reference
+* Click save
 
 Expected Results
+* The selected budget should have added the transaction amount to its current value
+* If the value is under 50% the bar should be green
+* If it's over 50 but within 100 it should be yellow
+* If it's over 100 the progress bar should be red
+
+# Test Case 2.2
+
+Feature: Adding transactions
+
+Purpose: Test that a negative transaction amount will not be allowed
+
+Test Data: A valid budget
+
+Test Actions:
+* Click the create transaction button, near the carousel, from the dashboard
+* Enter a valid transaction name, like "Test Transaction"
+* Enter a negative transaction amount
+
+Expected Results
+* The negative transaction amount shouldn't even be allowed as an input into the field. If working as intended, the input is to be rejected.
 
