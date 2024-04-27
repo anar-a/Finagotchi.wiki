@@ -56,8 +56,8 @@ Steps required to reproduce:
 * Click "log out" from the menu
 * Revisit the dashboard without signing into another account
 
-Cause:
+Cause: Somehow the requests are being cached, such that a call to get the budgets will return the results of a previous request, though the user is already signed out.
 
 Status: Open
 
-Resolution: 
+Resolution: Figure out a way to circumvent the caching
