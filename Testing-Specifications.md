@@ -186,16 +186,20 @@ Expected Results:
 * The button should become disabled for a moment
 * A transaction with the provided information should appear shortly after. If one appears with the correct information, things are working as intended.
 
-# Test Case
+# Test Case 5.1
 
-Feature:
+Feature: Logging out
 
-Purpose:
+Purpose: Logging out from an account makes it so that the user must sign in again to view their account information.
 
-Test Data:
+Test Data: A valid account
 
 Test Actions:
-*
+* Go to the dashboard
+* From the menu on the left, click "Log Out"
 
 Expected Results:
-*
+* The user should be redirected to the home page
+* Revisiting the dashboard should show empty data or not allow the user in at all
+
+### This test case resulted in incident 5.1
