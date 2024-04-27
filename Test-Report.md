@@ -62,7 +62,7 @@ Status: Open
 
 Resolution: Figure out a way to circumvent the caching
 
-# Items Tested
+# Summary of Items Tested
 The following items are outlined in the test specification. We have tested many more aspects of the website without documenting it, but these are perhaps some of the more significant ones.
 * The user signing up to the website with an email and password
 * The user attempting to sign up with a weak password
