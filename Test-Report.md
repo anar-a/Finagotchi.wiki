@@ -44,6 +44,8 @@ Resolution: Adding more than one budget doesn't cause this. The actual fix:
 
 # Incident 5.1
 
+Description: Clicking sign out does not truly sign a user out
+
 Severity: High
 
 Date: 4/26/2024
