@@ -2,7 +2,7 @@
 
 # Incidents
 
-### 1.1.3.1
+### 1.3.1
 Description: User completes the signup experience and adds budgets which should show up on the carousel in the dashboard
 
 Severity: Low
@@ -16,13 +16,13 @@ Steps required to reproduce:
 * Get redirect to the dashboard
 * Check the profile modal's name field
 
-Cause: Pull request conflicting with an older pull request
+Cause: Buggy interaction between code
 
-Status: Open
+Status: Closed
 
-Resolution: None
+Resolution: Transferring the code to another file which ended up working better.
 
-### 1.1.3.2
+### 1.3.2
 Description: User completes the signup experience and adds a single budget.
 
 Severity: High
