@@ -41,3 +41,21 @@ Cause: Bug that showed up now even though it's been here the whole time
 Status: Open
 
 Resolution: Adding more than one budget doesn't cause this. The actual fix:
+
+# Incident 5.1
+
+Severity: High
+
+Date: 4/26/2024
+
+Steps required to reproduce:
+* Sign into an account
+* Go to the dashboard
+* Click "log out" from the menu
+* Revisit the dashboard without signing into another account
+
+Cause:
+
+Status: Open
+
+Resolution: 
