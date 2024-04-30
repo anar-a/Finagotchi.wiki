@@ -25,7 +25,6 @@ The back end is written in JavaScript. It has the API calls for users to interac
 * Get the user
 * Request to create a user
 * Edit the user's information
-
 ### Budget
 * Create a budget
 * Create multiple budgets at once
@@ -33,14 +32,14 @@ The back end is written in JavaScript. It has the API calls for users to interac
 * Retrieve a specific budget by ID
 * Edit a budget
 * Delete a budget
-
 ### Transaction
 * Add a transaction
 * Retrieve all of a user's transactions
-
 ### Pet
 * Get a user's pet
 * Edit a user's pet
 
 These are the API calls exposed directly to the user. More functions exist to manipulate the data for the above core data categories, but they are meant to be secured and thus not publicly accessible.
 
+## Database
+Our database is hosted in the cloud by Supabase. It was free and convenient for us to use as we are accessing it from different computers during development. The database itself is based on and interacted with using PostgreSQL, an open source alternative to MySQL. The database holds entity tables as described in the back end category above; it includes persistent data for the users, transactions, budgets, and pets. This data is integral for our application to function. I am unsure of how the data is exactly stored on the disk by PostgreSQL, however it certainly makes optimizations for data retrieval to be extremely quick even at scale.
