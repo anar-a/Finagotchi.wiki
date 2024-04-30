@@ -39,8 +39,8 @@ The back end is written in JavaScript. It has the API calls for users to interac
 * Retrieve all of a user's transactions
 
 ### Pet
-** Get a user's pet
-** Edit a user's pet
+* Get a user's pet
+* Edit a user's pet
 
 These are the API calls exposed directly to the user. More functions exist to manipulate the data for the above core data categories, but they are meant to be secured and thus not publicly accessible.
 
