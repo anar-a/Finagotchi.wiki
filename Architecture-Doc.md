@@ -18,3 +18,29 @@ As in the description, we have a peculiarity with our system, that being the fro
 * Transaction page - A consolidated page to view transactions made against all budgets.
 * Budget page - A page to manipulate budgets - old or new. New budgets can be added here or old ones can be edited and deleted.
 * Profile modal - A popup view of the user's profile which provides settings to be edited.
+
+## Back End
+The back end is written in JavaScript. It has the API calls for users to interact with the system. It also interacts with the database which holds all user and system data. The following are some web API calls that our back end gives:
+### User
+* Get the user
+* Request to create a user
+* Edit the user's information
+
+### Budget
+* Create a budget
+* Create multiple budgets at once
+* Retrieve a user's budgets
+* Retrieve a specific budget by ID
+* Edit a budget
+* Delete a budget
+
+### Transaction
+* Add a transaction
+* Retrieve all of a user's transactions
+
+### Pet
+** Get a user's pet
+** Edit a user's pet
+
+These are the API calls exposed directly to the user. More functions exist to manipulate the data for the above core data categories, but they are meant to be secured and thus not publicly accessible.
+
