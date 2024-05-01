@@ -31,7 +31,9 @@ Some environment variables are necessary to get the server running. These are st
 * Once the home page is open, there will be a navigation bar at the top
 * Click the sign up button. A new page should open, requesting an email and password
 
-<img src="https://github.com/anar-a/Finagotchi/assets/92618774/eabcf4e0-cced-4978-9a58-69898a39fda7" width=500 />
+<img src="https://github.com/anar-a/Finagotchi/assets/92618774/eabcf4e0-cced-4978-9a58-69898a39fda7" width=350 />
 
 
-
+# Creating initial budgets, setting the account profile name, and pet name
+* After an account is created, the user will be redirected to the signup-experience
+* Here, the user may enter 
