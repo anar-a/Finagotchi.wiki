@@ -26,3 +26,12 @@ Some environment variables are necessary to get the server running. These are st
 * Navigate to the domain where Finagotchi is hosted
 
 ![image](https://github.com/anar-a/Finagotchi/assets/92618774/151e6f92-756c-401e-b2a3-0ec9e525a84d)
+
+# Creating an account
+* Once the home page is open, there will be a navigation bar at the top
+* Click the sign up button. A new page should open, requesting an email and password
+
+<img src="https://github.com/anar-a/Finagotchi/assets/92618774/eabcf4e0-cced-4978-9a58-69898a39fda7" width=500 />
+
+
+
