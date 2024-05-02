@@ -67,13 +67,34 @@ A transaction right before it is added might look like the following:
 Clicking add will finalize the process. The carousel should update to reflect the changed budget.
 
 # Viewing transactions from the transaction page
-On the left menu of the dashboard, there is a button that says transactions. Clicking it will direct the user to the transactions page.
+On the left menu of the dashboard, there is a button that says "transaction":
+
+![image](https://github.com/anar-a/Finagotchi/assets/92618774/55a828c3-9ade-4b46-bcb4-737707d532b7)
+
+ Clicking it will direct the user to the transactions page.
 
 ![image](https://github.com/anar-a/Finagotchi/assets/92618774/640fde8f-404c-4db0-b690-190ff97a8fc6)
 
 * This page shows a list of all the transactions made regardless of budget
 * Using the fields at the top, it may also be an avenue to add more transactions
 
+# Manipulating budgets after the signup experience
+After the signup experience, there is a dedicated place to add new budgets or edit or delete existing ones. From the same left menu on the dashboard, clicking the "budget" button with a money bag icon directs the user to the budget page.
+
+![image](https://github.com/anar-a/Finagotchi/assets/92618774/f7f7b55f-52d6-4e01-b26d-2dc2bfd957cf)
+
+This page displays budgets and their balances.
+
+Clicking the pencil icon on one of the budgets will bring up a menu which is used for manipulation options.
+
+![image](https://github.com/anar-a/Finagotchi/assets/92618774/9ede5b0a-0dae-46d7-a383-e36f9d587aa4)
+
+# Signing out
+On the dashboard left-hand side menu, there is a button with text "Log Out". 
+
+![image](https://github.com/anar-a/Finagotchi/assets/92618774/73b5ca00-a0d8-4a41-8cfe-5401210829b0)
+
+Clicking this button will sign the user out and redirect them to the home page.
 
 
 
