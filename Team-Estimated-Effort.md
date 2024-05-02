@@ -1,4 +1,4 @@
-Team estimated effort is not greatly relevant or significant to our project, so this document isn't clear to consider. However, I will provide a list of tasks that each member of the team completed. It should give a good idea of each member's contributions.
+Estimated effort is not greatly relevant or significant to our project, so this document isn't clear to consider. However, I will provide a list of tasks that each member of the team completed. It should give a good idea of each member's contributions.
 
 # Brandon Zubia
 * Handling the authentication and creation of user accounts - connecting auth0 to the project
