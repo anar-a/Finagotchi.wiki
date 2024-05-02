@@ -96,5 +96,9 @@ On the dashboard left-hand side menu, there is a button with text "Log Out".
 
 Clicking this button will sign the user out and redirect them to the home page.
 
+# Glossary
+* User - the entity operating the website at a given moment
+* Budget - a user's financial goal and obligation including a name, target, and amount currently spent
+* Transaction - a charge made in relation to a budget that reflects on its status
 
 
