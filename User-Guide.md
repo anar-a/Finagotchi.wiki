@@ -43,4 +43,8 @@ Some environment variables are necessary to get the server running. These are st
 * Then proceed to type in a budget's name, its target goal, and current balance
 * More than one budget may be added by clicking the "add budget" button
 * A budget may be removed by clicking the remove button
+* The next page will provide a field to enter the pet's name
+
+![image](https://github.com/anar-a/Finagotchi/assets/92618774/5f855587-e8b7-420c-9360-4b181d342918)
+* After clicking submit on this page, the user has completed the signup process
 
