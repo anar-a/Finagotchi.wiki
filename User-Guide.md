@@ -36,4 +36,11 @@ Some environment variables are necessary to get the server running. These are st
 
 # Creating initial budgets, setting the account profile name, and pet name
 * After an account is created, the user will be redirected to the signup-experience
-* Here, the user may enter 
+* Here, the user may enter a few details regarding their profile
+
+![image](https://github.com/anar-a/Finagotchi/assets/92618774/b45f17be-fe85-42a9-859f-bb422ef5e162)
+* Type in the name for your user profile
+* Then proceed to type in a budget's name, its target goal, and current balance
+* More than one budget may be added by clicking the "add budget" button
+* A budget may be removed by clicking the remove button
+
