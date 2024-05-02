@@ -50,6 +50,7 @@ Some environment variables are necessary to get the server running. These are st
 
 # Adding a transaction from the dashboard
 The user's dashboard page should look something like this:
+
 <img src="https://github.com/anar-a/Finagotchi/assets/92618774/08f0e052-8534-4316-b2f6-e8c193975d42)" width=450 />
 
 ### The carousel at the top shows the state of the current budgets
