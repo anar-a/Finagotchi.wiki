@@ -45,6 +45,23 @@ Some environment variables are necessary to get the server running. These are st
 * A budget may be removed by clicking the remove button
 * The next page will provide a field to enter the pet's name
 
-![image](https://github.com/anar-a/Finagotchi/assets/92618774/5f855587-e8b7-420c-9360-4b181d342918)
+<img src="https://github.com/anar-a/Finagotchi/assets/92618774/5f855587-e8b7-420c-9360-4b181d342918" width=350 />
 * After clicking submit on this page, the user has completed the signup process
+
+# Adding a transaction from the dashboard
+The user's dashboard page should look something like this:
+<img src="https://github.com/anar-a/Finagotchi/assets/92618774/08f0e052-8534-4316-b2f6-e8c193975d42)" width=450 />
+
+### The carousel at the top shows the state of the current budgets
+To manipulate these budgets, we may add transactions. The following button will make a modal pop up when clicked:
+![image](https://github.com/anar-a/Finagotchi/assets/92618774/db0a60a5-e7e7-4d11-be17-c75bf769d283)
+
+The modal provides fields relevant to a transaction. Its name, the amount incurred, and the budget it is aimed at.
+![image](https://github.com/anar-a/Finagotchi/assets/92618774/24387e54-57fd-4e59-8ed4-999669f7d318)
+
+A transaction right before it is added might look like the following:
+![image](https://github.com/anar-a/Finagotchi/assets/92618774/15d654b1-6d0e-4094-93c5-e0720b25f19c)
+
+Clicking add will finalize the process. The carousel should update to reflect the changed budget.
+
 
