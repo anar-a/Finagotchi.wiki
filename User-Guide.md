@@ -46,7 +46,8 @@ Some environment variables are necessary to get the server running. These are st
 * The next page will provide a field to enter the pet's name
 
 <img src="https://github.com/anar-a/Finagotchi/assets/92618774/5f855587-e8b7-420c-9360-4b181d342918" width=350 />
-* After clicking submit on this page, the user has completed the signup process
+
+After clicking submit on this page, the user has completed the signup process
 
 # Adding a transaction from the dashboard
 The user's dashboard page should look something like this:
@@ -64,5 +65,15 @@ A transaction right before it is added might look like the following:
 ![image](https://github.com/anar-a/Finagotchi/assets/92618774/15d654b1-6d0e-4094-93c5-e0720b25f19c)
 
 Clicking add will finalize the process. The carousel should update to reflect the changed budget.
+
+# Viewing transactions from the transaction page
+On the left menu of the dashboard, there is a button that says transactions. Clicking it will direct the user to the transactions page.
+
+![image](https://github.com/anar-a/Finagotchi/assets/92618774/640fde8f-404c-4db0-b690-190ff97a8fc6)
+
+* This page shows a list of all the transactions made regardless of budget
+* Using the fields at the top, it may also be an avenue to add more transactions
+
+
 
 
